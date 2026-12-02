@@ -55,6 +55,8 @@ Pure stdlib Python; no installs required.
 5. **RL (deferred)** — `train/configs/grpo_qwen.yaml` + `runbooks/kaggle.md|fal.md`:
    exact contract + cost math, **UNRUN** (no GPU in the build sandbox).
 
+External validation: `results/ping-or-peek-crosscheck.md` — reproduction of Snorkel's ping-or-peek study from their public dataset (23.1% of scorer-exposed rollouts peeked, check-in drop 13.3 points, McNemar p=1.8e-4) plus a TraceGrade cross-check against their 250 published peek labels.
+
 ## Integration — tracegrade (cross-repo: `../tracegrade`)
 `make cheat` pipes every exploit trace through the sibling **tracegrade**
 detector; the per-task audits are committed at
