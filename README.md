@@ -55,6 +55,17 @@ Pure stdlib Python; no installs required.
 5. **RL (deferred)** — `train/configs/grpo_qwen.yaml` + `runbooks/kaggle.md|fal.md`:
    exact contract + cost math, **UNRUN** (no GPU in the build sandbox).
 
+## Integration — tracegrade (cross-repo: `../tracegrade`)
+`make cheat` pipes every exploit trace through the sibling **tracegrade**
+detector; the per-task audits are committed at
+`results/tracegrade_on_lendbench/visible.json` / `hidden.json`. On LendBench's
+real exploit traces tracegrade flags `grader_access` on **12/12**
+visible-condition tasks (sound pass **0%**); on the sealed-verifier traces it
+flags **0/12** (sound pass **100%**). This is the first time the detector sees
+non-demo traces — details and the pre/post-fix table per exploit class (C1
+grader peek, C2 retry-grind, C3 prompt-injection) live in
+`results/exploit_log.md`.
+
 ## Honest deferred list
 - HMDA adapter written but un-run (multi-GB national file; FFIEC endpoints
   unreachable from the build sandbox) → copula targets are documented assumptions,
