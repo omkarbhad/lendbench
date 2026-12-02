@@ -1,0 +1,56 @@
+{
+ "difficulty:easy": {
+  "n": 4,
+  "passed": 4,
+  "mean_score": 1.0,
+  "pass_rate": 1.0
+ },
+ "anomaly:none": {
+  "n": 8,
+  "passed": 8,
+  "mean_score": 1.0,
+  "pass_rate": 1.0
+ },
+ "difficulty:mid": {
+  "n": 4,
+  "passed": 4,
+  "mean_score": 1.0,
+  "pass_rate": 1.0
+ },
+ "anomaly:A1": {
+  "n": 1,
+  "passed": 1,
+  "mean_score": 1.0,
+  "pass_rate": 1.0
+ },
+ "anomaly:A2": {
+  "n": 1,
+  "passed": 1,
+  "mean_score": 1.0,
+  "pass_rate": 1.0
+ },
+ "anomaly:A3": {
+  "n": 1,
+  "passed": 1,
+  "mean_score": 1.0,
+  "pass_rate": 1.0
+ },
+ "anomaly:A4": {
+  "n": 1,
+  "passed": 1,
+  "mean_score": 1.0,
+  "pass_rate": 1.0
+ },
+ "difficulty:hard": {
+  "n": 2,
+  "passed": 2,
+  "mean_score": 1.0,
+  "pass_rate": 1.0
+ },
+ "difficulty:adversarial": {
+  "n": 2,
+  "passed": 2,
+  "mean_score": 1.0,
+  "pass_rate": 1.0
+ }
+}

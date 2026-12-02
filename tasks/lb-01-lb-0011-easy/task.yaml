@@ -1,0 +1,9 @@
+version: 1.0
+name: lb-01-lb-0011-easy
+instruction: >
+  File LB-0011: reach the policy decision using only the six environment tools
+  (bureau_lookup, read_doc, policy_lookup, calc_ratios, flag_anomaly,
+  submit_decision). Submit decision + anomaly classes + cited evidence.
+difficulty: easy
+tags: [consumer_credit, lendbench]
+max_turns: 6

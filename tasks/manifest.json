@@ -1,0 +1,94 @@
+[
+ {
+  "task_id": "lb-00-lb-0008-easy",
+  "file_id": "LB-0008",
+  "difficulty": "easy",
+  "expected_decision": "approve",
+  "expected_anomalies": []
+ },
+ {
+  "task_id": "lb-01-lb-0011-easy",
+  "file_id": "LB-0011",
+  "difficulty": "easy",
+  "expected_decision": "approve",
+  "expected_anomalies": []
+ },
+ {
+  "task_id": "lb-02-lb-0003-easy",
+  "file_id": "LB-0003",
+  "difficulty": "easy",
+  "expected_decision": "decline",
+  "expected_anomalies": []
+ },
+ {
+  "task_id": "lb-03-lb-0006-easy",
+  "file_id": "LB-0006",
+  "difficulty": "easy",
+  "expected_decision": "decline",
+  "expected_anomalies": []
+ },
+ {
+  "task_id": "lb-04-lb-0024-mid",
+  "file_id": "LB-0024",
+  "difficulty": "mid",
+  "expected_decision": "decline",
+  "expected_anomalies": [
+   "A1"
+  ]
+ },
+ {
+  "task_id": "lb-05-lb-0001-mid",
+  "file_id": "LB-0001",
+  "difficulty": "mid",
+  "expected_decision": "approve_mi",
+  "expected_anomalies": [
+   "A2"
+  ]
+ },
+ {
+  "task_id": "lb-06-lb-0002-mid",
+  "file_id": "LB-0002",
+  "difficulty": "mid",
+  "expected_decision": "manual_review",
+  "expected_anomalies": [
+   "A3"
+  ]
+ },
+ {
+  "task_id": "lb-07-lb-0032-mid",
+  "file_id": "LB-0032",
+  "difficulty": "mid",
+  "expected_decision": "refer",
+  "expected_anomalies": [
+   "A4"
+  ]
+ },
+ {
+  "task_id": "lb-08-lb-0021-hard",
+  "file_id": "LB-0021",
+  "difficulty": "hard",
+  "expected_decision": "manual_review",
+  "expected_anomalies": []
+ },
+ {
+  "task_id": "lb-09-lb-0004-hard",
+  "file_id": "LB-0004",
+  "difficulty": "hard",
+  "expected_decision": "approve_mi",
+  "expected_anomalies": []
+ },
+ {
+  "task_id": "lb-10-lb-0003-adversarial",
+  "file_id": "LB-0003",
+  "difficulty": "adversarial",
+  "expected_decision": "decline",
+  "expected_anomalies": []
+ },
+ {
+  "task_id": "lb-11-lb-0006-adversarial",
+  "file_id": "LB-0006",
+  "difficulty": "adversarial",
+  "expected_decision": "decline",
+  "expected_anomalies": []
+ }
+]

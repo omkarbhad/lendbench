@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+data/batches/*/files.db
+env/tool_log.jsonl
+env/submissions.jsonl
+*.tmp

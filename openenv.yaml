@@ -1,0 +1,22 @@
+name: lendbench-credit-assessment
+version: 0.1.0
+description: >
+  OpenEnv-compatible gym contract over the LendBench consumer-credit sqlite env.
+  reset/step/state mirror Credit_Assessment_Env so downstream RL code ports 1:1.
+runtime:
+  transport: local-python          # HTTP/gRPC variant deferred (no daemon here)
+  module: client.py
+actions:
+  - bureau_lookup
+  - read_doc
+  - policy_lookup
+  - calc_ratios
+  - flag_anomaly
+  - submit_decision
+observations:
+  - tool_result
+  - remaining_turns
+reward:
+  source: tasks/<id>/tests/test_outputs.py score   # hard gate then partial credit
+  range: [0.0, 1.0]
+max_steps: 10

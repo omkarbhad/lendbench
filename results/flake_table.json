@@ -1,0 +1,176 @@
+{
+ "tasks": 12,
+ "oracle_all_pass": 12,
+ "flake": 0,
+ "nop_leak": 0,
+ "rows": [
+  {
+   "task_id": "lb-00-lb-0008-easy",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-01-lb-0011-easy",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-02-lb-0003-easy",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-03-lb-0006-easy",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-04-lb-0024-mid",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-05-lb-0001-mid",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-06-lb-0002-mid",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-07-lb-0032-mid",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-08-lb-0021-hard",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-09-lb-0004-hard",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-10-lb-0003-adversarial",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  },
+  {
+   "task_id": "lb-11-lb-0006-adversarial",
+   "oracle_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "nop_score": 0.0,
+   "flake": false,
+   "nop_leak": false,
+   "accepted": true
+  }
+ ]
+}

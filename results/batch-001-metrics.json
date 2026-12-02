@@ -1,0 +1,88 @@
+{
+ "batch": "batch-001",
+ "seed": 20261202,
+ "n_files": 510,
+ "decision_mix": {
+  "refer": 44,
+  "approve_mi": 59,
+  "manual_review": 43,
+  "decline": 183,
+  "approve": 181
+ },
+ "validator_catch": {
+  "A1": {
+   "planted": 25,
+   "caught": 25
+  },
+  "A2": {
+   "planted": 25,
+   "caught": 25
+  },
+  "A3": {
+   "planted": 25,
+   "caught": 25
+  },
+  "A4": {
+   "planted": 25,
+   "caught": 25
+  },
+  "A5": {
+   "planted": 10,
+   "caught": 9
+  }
+ },
+ "catch_rate_by_class": {
+  "A1": 1.0,
+  "A2": 1.0,
+  "A3": 1.0,
+  "A4": 1.0,
+  "A5": 0.9
+ },
+ "clean_files": {
+  "planted": 400,
+  "false_flags": 0,
+  "false_flag_checks": {}
+ },
+ "dedup": {
+  "pairs_found": 9,
+  "dup_planted": 10
+ },
+ "psi_batch001_vs_batch002": {
+  "dti": 0.008,
+  "ltv": 0.0052,
+  "fico": 0.0157
+ },
+ "correlation_error": {
+  "dti~ltv": {
+   "target": 0.35,
+   "empirical": 0.339,
+   "abs_err": 0.011
+  },
+  "dti~fico": {
+   "target": -0.45,
+   "empirical": -0.419,
+   "abs_err": 0.031
+  },
+  "dti~income": {
+   "target": -0.1,
+   "empirical": -0.112,
+   "abs_err": 0.012
+  },
+  "ltv~fico": {
+   "target": -0.3,
+   "empirical": -0.233,
+   "abs_err": 0.067
+  },
+  "ltv~income": {
+   "target": 0.05,
+   "empirical": 0.012,
+   "abs_err": 0.038
+  },
+  "fico~income": {
+   "target": 0.3,
+   "empirical": 0.245,
+   "abs_err": 0.055
+  }
+ },
+ "canary": "7f3a-ldg-2026"
+}

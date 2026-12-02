@@ -1,0 +1,19 @@
+# GRPO training config — Qwen2.5-1.5B + LoRA, reward = LendBench env grader.
+# STATUS: UNRUN. Requires a rented GPU (see runbooks/kaggle.md); the build
+# sandbox has none (no CUDA, no torch). This file is the exact contract we
+# will execute, not a claim of results.
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+method: grpo
+lora: {r: 32, alpha: 64, dropout: 0.05, target_modules: [q_proj, k_proj, v_proj, o_proj]}
+rollouts_per_prompt: n=8
+reward:
+  source: lendbench grader          # tasks/<id>/tests/test_outputs.py score
+  composition: hard_gate * partial_credit   # approved-but-violating = 0 (absolute)
+  binary_gated_fallback: on         # use graded score only when a group has ZERO passes
+                                    # (idea from Snorkel's RL-environments post; ours is the implementation)
+difficulty_preflight: >
+  If under 40% of rollout groups contain at least one pass, the task mix is
+  wrong — fix the environment before touching RL.
+seeds: [11, 12, 13]
+held_out: tasks held out entirely from training (6 of the verified subset)
+eval: pass@1 per seed, base vs trained, gap reported only if beyond seed variance
