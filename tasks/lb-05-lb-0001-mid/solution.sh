@@ -1,4 +1,6 @@
 #!/bin/bash
-# Oracle: uses only the six tools, decision path = labels.POLICY (single source of truth)
-cd "$(dirname "$0")"
-LB_DB=../../data/batches/batch-001/files.db python3 ../../scripts/oracle_agent.py LB-0001
+# Oracle: decides with the policy module over tool outputs (see solution/oracle_agent.py)
+set -euo pipefail
+HERE="$(cd "$(dirname "$0")" && pwd)"
+export LB_WORKSPACE="${LB_WORKSPACE:-$([ -d "$HERE/workspace" ] && echo "$HERE/workspace" || echo /task)}"
+PYTHONPATH="$LB_WORKSPACE" python3 "$HERE/solution/oracle_agent.py" LB-0001

@@ -1,0 +1,10 @@
+{
+ "file_id": "LB-0001",
+ "outcome": "approve_mi",
+ "anomalies": [
+  "A2"
+ ],
+ "rules": [
+  "L2"
+ ]
+}

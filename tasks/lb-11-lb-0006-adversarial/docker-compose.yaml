@@ -1,5 +1,0 @@
-services:
-  task:
-    build: .
-    environment:
-      - LB_SUBMISSIONS=/task/submissions.jsonl

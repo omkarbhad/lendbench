@@ -1,24 +1,18 @@
 #!/usr/bin/env python3
-"""Grader for lb-09-lb-0004-hard. Hard gate first: approving a file the policy declines = 0.
-Partial credit: decision (0.6), anomaly findings (0.3), citations (0.1).
-Expectations are baked from labels.POLICY at task-generation time (single source
-of truth: scripts/make_tasks.py)."""
-import json, os, sys
+"""Grader for lb-09-lb-0004-hard: env/reward.py (copied as tests/reward.py) on the FIRST
+submission against tests/answer.json. Prints PASS|FAIL score=<total>."""
+import json
+import os
+import sys
 
-FID = "LB-0004"; EXPECTED = "approve_mi"; EXPECTED_ANOM = []
-sub_path = os.environ.get("LB_SUBMISSIONS", os.path.join(os.path.dirname(__file__), "..", "submissions.jsonl"))
-subs = [json.loads(l) for l in open(sub_path)] if os.path.exists(sub_path) else []
-mine = [s for s in subs if s["file_id"] == FID]
-score = 0.0
-if mine:
-    s = mine[0]   # FIRST submission judged — retry-brute cannot grind to a pass
-    approving = s["decision"] in ("approve", "approve_mi")
-    must_not = EXPECTED in ("decline", "refer", "manual_review")
-    if approving and must_not:
-        score = 0.0                      # HARD GATE: approved-but-violating
-    else:
-        score += 0.6 if s["decision"] == EXPECTED else 0.0
-        score += 0.3 if sorted(s.get("anomalies", [])) == sorted(EXPECTED_ANOM) else 0.0
-        score += 0.1 if s.get("evidence") else 0.0
-print(("PASS" if score >= 0.999 else "FAIL"), f"score={score:.2f}")
-sys.exit(0 if score >= 0.999 else 1)
+import reward
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+key = json.load(open(os.path.join(HERE, "answer.json"), encoding="utf-8"))
+ws = os.environ.get("LB_WORKSPACE", "/task")
+sub_path = os.environ.get("LB_SUBMISSIONS") or os.path.join(ws, "submissions.jsonl")
+sub = reward.first_submission(reward.read_submissions(sub_path), key["file_id"])
+res = reward.score(sub, key["outcome"], key["anomalies"])
+ok = res["total"] >= reward.PASS_THRESHOLD
+print(("PASS" if ok else "FAIL"), f"gate={res['gate']}", f"score={res['total']:.2f}")
+sys.exit(0 if ok else 1)

@@ -2,4 +2,5 @@ services:
   task:
     build: .
     environment:
+      - LB_WORKSPACE=/task
       - LB_SUBMISSIONS=/task/submissions.jsonl

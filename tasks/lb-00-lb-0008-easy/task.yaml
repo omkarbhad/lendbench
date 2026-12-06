@@ -1,9 +1,9 @@
 version: 1.0
 name: lb-00-lb-0008-easy
-instruction: >
-  File LB-0008: reach the policy decision using only the six environment tools
-  (bureau_lookup, read_doc, policy_lookup, calc_ratios, flag_anomaly,
-  submit_decision). Submit decision + anomaly classes + cited evidence.
+instruction_file: instruction.md
 difficulty: easy
 tags: [consumer_credit, lendbench]
-max_turns: 6
+max_turns: 8
+agent_workspace: workspace/        # the only directory copied into the agent image
+solution: solution.sh              # mounted at solve time only
+verify: run-tests.sh               # tests/ mounted at verify time only

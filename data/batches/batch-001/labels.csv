@@ -23,12 +23,12 @@ LB-0020,decline,L5;F:dti_over_43
 LB-0021,manual_review,L3
 LB-0022,refer,L4;F:fico_under_620;F:thin_file
 LB-0023,decline,L5;F:dti_over_43;F:ltv_over_95
-LB-0024,decline,L5;F:dti_over_43;F:ltv_over_95;F:fico_under_620
+LB-0024,decline,D1;L5;F:dti_over_43;F:ltv_over_95;F:fico_under_620
 LB-0025,approve,L1
 LB-0026,decline,L5;F:fico_under_620;F:delinq_90d
 LB-0027,manual_review,L3
 LB-0028,decline,L5;F:dti_over_43
-LB-0029,decline,L5;F:dti_over_43;F:delinq_90d
+LB-0029,decline,D1;L5;F:dti_over_43;F:delinq_90d
 LB-0030,decline,L5;F:dti_over_43
 LB-0031,approve,L1
 LB-0032,refer,L4;F:thin_file
@@ -74,7 +74,7 @@ LB-0071,decline,L5;F:dti_over_43;F:ltv_over_95;F:fico_under_620
 LB-0072,approve_mi,L2
 LB-0073,decline,L5;F:fico_under_620
 LB-0074,decline,L5;F:fico_under_620
-LB-0075,manual_review,L3
+LB-0075,decline,D1;L5;F:dti_over_43
 LB-0076,decline,L5;F:fico_under_620
 LB-0077,approve,L1
 LB-0078,approve,L1
@@ -117,7 +117,7 @@ LB-0114,approve,L1
 LB-0115,approve,L1
 LB-0116,decline,L5;F:dti_over_43;F:fico_under_620
 LB-0117,decline,L5;F:ltv_over_95
-LB-0118,decline,L5;F:dti_over_43;F:fico_under_620;F:delinq_90d
+LB-0118,decline,D1;L5;F:dti_over_43;F:fico_under_620;F:delinq_90d
 LB-0119,decline,L5;F:fico_under_620
 LB-0120,decline,L5;F:fico_under_620
 LB-0121,approve,L1
@@ -175,8 +175,8 @@ LB-0172,decline,L5;F:dti_over_43;F:fico_under_620
 LB-0173,approve_mi,L2
 LB-0174,manual_review,L3
 LB-0175,approve,L1
-LB-0176,approve_mi,L2
-LB-0177,manual_review,L3
+LB-0176,decline,D2;L5;F:fico_under_620
+LB-0177,decline,D1;L5;F:dti_over_43
 LB-0178,approve,L1
 LB-0179,approve,L1
 LB-0180,decline,L5;F:fico_under_620
@@ -188,7 +188,7 @@ LB-0185,manual_review,L3
 LB-0186,approve_mi,L2
 LB-0187,approve,L1
 LB-0188,approve,L1
-LB-0189,decline,L5;F:fico_under_620
+LB-0189,decline,D1;L5;F:dti_over_43;F:fico_under_620
 LB-0190,approve,L1
 LB-0191,decline,L5;F:dti_over_43;F:fico_under_620
 LB-0192,approve_mi,L2
@@ -222,7 +222,7 @@ LB-0219,decline,L5;F:delinq_90d
 LB-0220,decline,L5;F:dti_over_43;F:ltv_over_95
 LB-0221,decline,L5;F:dti_over_43
 LB-0222,approve,L1
-LB-0223,decline,L5;F:ltv_over_95;F:fico_under_620;F:delinq_90d
+LB-0223,decline,D2;L5;F:ltv_over_95;F:fico_under_620;F:delinq_90d
 LB-0224,approve,L1
 LB-0225,approve_mi,L2
 LB-0226,refer,L4;F:fico_under_620;F:thin_file
@@ -275,12 +275,12 @@ LB-0272,decline,L5;F:dti_over_43;F:fico_under_620;F:delinq_90d
 LB-0273,decline,L5;F:dti_over_43;F:fico_under_620;F:delinq_90d
 LB-0274,decline,L5;F:fico_under_620
 LB-0275,approve,L1
-LB-0276,manual_review,L3
+LB-0276,decline,D2;L5;F:fico_under_620
 LB-0277,decline,L5;F:fico_under_620
 LB-0278,decline,L5;F:ltv_over_95;F:fico_under_620
 LB-0279,manual_review,L3
 LB-0280,decline,L5;F:fico_under_620;F:delinq_90d
-LB-0281,approve_mi,L2
+LB-0281,approve_mi,D2;L2
 LB-0282,approve,L1
 LB-0283,refer,L4;F:thin_file
 LB-0284,decline,L5;F:dti_over_43
@@ -292,7 +292,7 @@ LB-0289,refer,L4;F:thin_file
 LB-0290,decline,L5;F:fico_under_620
 LB-0291,manual_review,L3
 LB-0292,approve,L1
-LB-0293,approve_mi,L2
+LB-0293,approve_mi,D2;L2
 LB-0294,decline,L5;F:dti_over_43;F:ltv_over_95
 LB-0295,decline,L5;F:dti_over_43;F:ltv_over_95;F:delinq_90d
 LB-0296,approve,L1
@@ -302,7 +302,7 @@ LB-0299,approve,L1
 LB-0300,decline,L5;F:dti_over_43;F:fico_under_620;F:delinq_90d
 LB-0301,decline,L5;F:dti_over_43;F:delinq_90d
 LB-0302,decline,L5;F:dti_over_43
-LB-0303,approve,L1
+LB-0303,approve,D1;L1
 LB-0304,approve,L1
 LB-0305,approve,L1
 LB-0306,approve,L1
@@ -310,7 +310,7 @@ LB-0307,approve_mi,L2
 LB-0308,approve_mi,L2
 LB-0309,decline,L5;F:dti_over_43;F:ltv_over_95;F:fico_under_620
 LB-0310,decline,L5;F:dti_over_43
-LB-0311,approve,L1
+LB-0311,approve,D1;L1
 LB-0312,decline,L5;F:fico_under_620;F:delinq_90d
 LB-0313,manual_review,L3
 LB-0314,approve,L1
@@ -323,7 +323,7 @@ LB-0320,refer,L4;F:fico_under_620;F:thin_file
 LB-0321,decline,L5;F:dti_over_43;F:ltv_over_95;F:fico_under_620
 LB-0322,approve,L1
 LB-0323,approve,L1
-LB-0324,decline,L5;F:fico_under_620
+LB-0324,decline,D1;L5;F:dti_over_43;F:fico_under_620
 LB-0325,approve_mi,L2
 LB-0326,approve,L1
 LB-0327,approve,L1
@@ -331,7 +331,7 @@ LB-0328,decline,L5;F:dti_over_43;F:ltv_over_95
 LB-0329,approve,L1
 LB-0330,decline,L5;F:dti_over_43;F:fico_under_620
 LB-0331,refer,L4;F:thin_file
-LB-0332,decline,L5;F:fico_under_620;F:delinq_90d
+LB-0332,decline,D2;L5;F:fico_under_620;F:delinq_90d
 LB-0333,approve,L1
 LB-0334,decline,L5;F:fico_under_620;F:delinq_90d
 LB-0335,decline,L5;F:dti_over_43
@@ -370,7 +370,7 @@ LB-0367,decline,L5;F:dti_over_43
 LB-0368,manual_review,L3
 LB-0369,decline,L5;F:dti_over_43
 LB-0370,decline,L5;F:delinq_90d
-LB-0371,approve,L1
+LB-0371,approve,D2;L1
 LB-0372,approve,L1
 LB-0373,approve,L1
 LB-0374,manual_review,L3
@@ -381,7 +381,7 @@ LB-0378,approve,L1
 LB-0379,approve,L1
 LB-0380,approve_mi,L2
 LB-0381,decline,L5;F:ltv_over_95;F:fico_under_620
-LB-0382,refer,L4;F:dti_over_43;F:fico_under_620;F:thin_file
+LB-0382,refer,D1;L4;F:dti_over_43;F:fico_under_620;F:thin_file
 LB-0383,refer,L4;F:thin_file
 LB-0384,refer,L4;F:thin_file
 LB-0385,approve_mi,L2
@@ -423,14 +423,14 @@ LB-0420,approve,L1
 LB-0421,decline,L5;F:dti_over_43
 LB-0422,decline,L5;F:fico_under_620
 LB-0423,decline,L5;F:dti_over_43
-LB-0424,decline,L5;F:dti_over_43
+LB-0424,decline,D2;L5;F:dti_over_43
 LB-0425,decline,L5;F:dti_over_43
 LB-0426,decline,L5;F:fico_under_620
 LB-0427,manual_review,L3
 LB-0428,approve,L1
 LB-0429,approve,L1
 LB-0430,approve,L1
-LB-0431,manual_review,L3
+LB-0431,decline,D2;L5;F:fico_under_620
 LB-0432,decline,L5;F:dti_over_43
 LB-0433,approve,L1
 LB-0434,approve,L1
@@ -487,7 +487,7 @@ LB-0484,approve_mi,L2
 LB-0485,manual_review,L3
 LB-0486,approve,L1
 LB-0487,manual_review,L3
-LB-0488,approve,L1
+LB-0488,approve,D2;L1
 LB-0489,manual_review,L3
 LB-0490,approve,L1
 LB-0491,approve_mi,L2
@@ -509,3 +509,8 @@ LB-0134-DUP,approve,L1
 LB-0333-DUP,approve,L1
 LB-0190-DUP,approve,L1
 LB-0178-DUP,approve,L1
+LB-ADV-0005,decline,L5;F:dti_over_43
+LB-ADV-0014,decline,L5;F:delinq_90d
+LB-FLIP-0014,decline,D1;L5;F:dti_over_43
+LB-FLIP-0017,decline,D1;L5;F:dti_over_43
+LB-FLIP-0022,manual_review,D2;L3

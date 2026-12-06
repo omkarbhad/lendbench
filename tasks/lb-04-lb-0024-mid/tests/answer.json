@@ -1,0 +1,14 @@
+{
+ "file_id": "LB-0024",
+ "outcome": "decline",
+ "anomalies": [
+  "A1"
+ ],
+ "rules": [
+  "D1",
+  "L5",
+  "F:dti_over_43",
+  "F:ltv_over_95",
+  "F:fico_under_620"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "file_id": "LB-FLIP-0017",
+ "outcome": "decline",
+ "anomalies": [
+  "A1"
+ ],
+ "rules": [
+  "D1",
+  "L5",
+  "F:dti_over_43"
+ ]
+}

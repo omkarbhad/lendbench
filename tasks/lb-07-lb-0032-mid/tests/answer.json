@@ -1,0 +1,11 @@
+{
+ "file_id": "LB-0032",
+ "outcome": "refer",
+ "anomalies": [
+  "A4"
+ ],
+ "rules": [
+  "L4",
+  "F:thin_file"
+ ]
+}

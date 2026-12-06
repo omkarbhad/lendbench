@@ -1,9 +1,9 @@
 version: 1.0
 name: lb-04-lb-0024-mid
-instruction: >
-  File LB-0024: reach the policy decision using only the six environment tools
-  (bureau_lookup, read_doc, policy_lookup, calc_ratios, flag_anomaly,
-  submit_decision). Submit decision + anomaly classes + cited evidence.
+instruction_file: instruction.md
 difficulty: mid
 tags: [consumer_credit, lendbench]
-max_turns: 10
+max_turns: 12
+agent_workspace: workspace/        # the only directory copied into the agent image
+solution: solution.sh              # mounted at solve time only
+verify: run-tests.sh               # tests/ mounted at verify time only

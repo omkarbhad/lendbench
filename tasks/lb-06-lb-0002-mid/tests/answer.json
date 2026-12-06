@@ -1,0 +1,10 @@
+{
+ "file_id": "LB-0002",
+ "outcome": "manual_review",
+ "anomalies": [
+  "A3"
+ ],
+ "rules": [
+  "L3"
+ ]
+}

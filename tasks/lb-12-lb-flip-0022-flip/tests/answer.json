@@ -1,0 +1,11 @@
+{
+ "file_id": "LB-FLIP-0022",
+ "outcome": "manual_review",
+ "anomalies": [
+  "A2"
+ ],
+ "rules": [
+  "D2",
+  "L3"
+ ]
+}

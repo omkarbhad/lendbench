@@ -1,0 +1,9 @@
+version: 1.0
+name: lb-10-lb-flip-0014-flip
+instruction_file: instruction.md
+difficulty: flip
+tags: [consumer_credit, lendbench]
+max_turns: 12
+agent_workspace: workspace/        # the only directory copied into the agent image
+solution: solution.sh              # mounted at solve time only
+verify: run-tests.sh               # tests/ mounted at verify time only

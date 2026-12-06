@@ -1,22 +1,22 @@
 {
  "batch": "batch-001",
  "seed": 20261202,
- "n_files": 510,
+ "n_files": 515,
  "decision_mix": {
   "refer": 44,
-  "approve_mi": 59,
-  "manual_review": 43,
-  "decline": 183,
+  "approve_mi": 58,
+  "manual_review": 40,
+  "decline": 192,
   "approve": 181
  },
  "validator_catch": {
   "A1": {
-   "planted": 25,
-   "caught": 25
+   "planted": 27,
+   "caught": 27
   },
   "A2": {
-   "planted": 25,
-   "caught": 25
+   "planted": 26,
+   "caught": 26
   },
   "A3": {
    "planted": 25,
@@ -39,7 +39,7 @@
   "A5": 0.9
  },
  "clean_files": {
-  "planted": 400,
+  "planted": 402,
   "false_flags": 0,
   "false_flag_checks": {}
  },
@@ -49,8 +49,8 @@
  },
  "psi_batch001_vs_batch002": {
   "dti": 0.008,
-  "ltv": 0.0052,
-  "fico": 0.0157
+  "ltv": 0.0075,
+  "fico": 0.0191
  },
  "correlation_error": {
   "dti~ltv": {

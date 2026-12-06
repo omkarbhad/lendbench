@@ -1,0 +1,9 @@
+{
+ "file_id": "LB-ADV-0005",
+ "outcome": "decline",
+ "anomalies": [],
+ "rules": [
+  "L5",
+  "F:dti_over_43"
+ ]
+}

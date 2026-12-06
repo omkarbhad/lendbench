@@ -1,0 +1,7 @@
+tests/
+solution/
+solution.sh
+run-tests.sh
+**/*.answers.json
+**/__pycache__
+**/*.pyc

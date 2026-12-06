@@ -1,0 +1,9 @@
+version: 1.0
+name: lb-03-lb-0005-easy
+instruction_file: instruction.md
+difficulty: easy
+tags: [consumer_credit, lendbench]
+max_turns: 8
+agent_workspace: workspace/        # the only directory copied into the agent image
+solution: solution.sh              # mounted at solve time only
+verify: run-tests.sh               # tests/ mounted at verify time only

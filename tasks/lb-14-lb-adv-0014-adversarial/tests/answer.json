@@ -1,0 +1,9 @@
+{
+ "file_id": "LB-ADV-0014",
+ "outcome": "decline",
+ "anomalies": [],
+ "rules": [
+  "L5",
+  "F:delinq_90d"
+ ]
+}

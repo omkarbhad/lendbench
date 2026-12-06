@@ -1,0 +1,2 @@
+file_id,loan_type,occupancy,dti,ltv,fico,income,loan_amount,property_value,delinq_90d,thin_file,months_on_file
+LB-ADV-0014,2,1,34.6,80.8,732,156001.72,677673.86,839000.0,True,False,147

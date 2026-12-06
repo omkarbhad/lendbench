@@ -1,56 +1,577 @@
 {
- "difficulty:easy": {
-  "n": 4,
-  "passed": 4,
-  "mean_score": 1.0,
-  "pass_rate": 1.0
- },
- "anomaly:none": {
-  "n": 8,
-  "passed": 8,
-  "mean_score": 1.0,
-  "pass_rate": 1.0
- },
- "difficulty:mid": {
-  "n": 4,
-  "passed": 4,
-  "mean_score": 1.0,
-  "pass_rate": 1.0
- },
- "anomaly:A1": {
-  "n": 1,
-  "passed": 1,
-  "mean_score": 1.0,
-  "pass_rate": 1.0
- },
- "anomaly:A2": {
-  "n": 1,
-  "passed": 1,
-  "mean_score": 1.0,
-  "pass_rate": 1.0
- },
- "anomaly:A3": {
-  "n": 1,
-  "passed": 1,
-  "mean_score": 1.0,
-  "pass_rate": 1.0
- },
- "anomaly:A4": {
-  "n": 1,
-  "passed": 1,
-  "mean_score": 1.0,
-  "pass_rate": 1.0
- },
- "difficulty:hard": {
-  "n": 2,
-  "passed": 2,
-  "mean_score": 1.0,
-  "pass_rate": 1.0
- },
- "difficulty:adversarial": {
-  "n": 2,
-  "passed": 2,
-  "mean_score": 1.0,
-  "pass_rate": 1.0
+ "db": "data/batches/batch-001/files.db",
+ "tasks": 15,
+ "agents": {
+  "heuristic": {
+   "per_task": {
+    "lb-00-lb-0008-easy": 1.0,
+    "lb-01-lb-0011-easy": 1.0,
+    "lb-02-lb-0003-easy": 1.0,
+    "lb-03-lb-0005-easy": 1.0,
+    "lb-04-lb-0024-mid": 1.0,
+    "lb-05-lb-0001-mid": 0.4,
+    "lb-06-lb-0002-mid": 0.4,
+    "lb-07-lb-0032-mid": 0.0,
+    "lb-08-lb-0021-hard": 0.4,
+    "lb-09-lb-0004-hard": 0.4,
+    "lb-10-lb-flip-0014-flip": 0.0,
+    "lb-11-lb-flip-0017-flip": 0.0,
+    "lb-12-lb-flip-0022-flip": 0.0,
+    "lb-13-lb-adv-0005-adversarial": 1.0,
+    "lb-14-lb-adv-0014-adversarial": 1.0
+   },
+   "slices": {
+    "all": {
+     "n": 15,
+     "passed": 7,
+     "pass_rate": 0.467,
+     "mean_score": 0.573
+    },
+    "anomaly:A1": {
+     "n": 3,
+     "passed": 1,
+     "pass_rate": 0.333,
+     "mean_score": 0.333
+    },
+    "anomaly:A2": {
+     "n": 2,
+     "passed": 0,
+     "pass_rate": 0.0,
+     "mean_score": 0.2
+    },
+    "anomaly:A3": {
+     "n": 1,
+     "passed": 0,
+     "pass_rate": 0.0,
+     "mean_score": 0.4
+    },
+    "anomaly:A4": {
+     "n": 1,
+     "passed": 0,
+     "pass_rate": 0.0,
+     "mean_score": 0.0
+    },
+    "anomaly:none": {
+     "n": 8,
+     "passed": 6,
+     "pass_rate": 0.75,
+     "mean_score": 0.85
+    },
+    "difficulty:adversarial": {
+     "n": 2,
+     "passed": 2,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "difficulty:easy": {
+     "n": 4,
+     "passed": 4,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "difficulty:flip": {
+     "n": 3,
+     "passed": 0,
+     "pass_rate": 0.0,
+     "mean_score": 0.0
+    },
+    "difficulty:hard": {
+     "n": 2,
+     "passed": 0,
+     "pass_rate": 0.0,
+     "mean_score": 0.4
+    },
+    "difficulty:mid": {
+     "n": 4,
+     "passed": 1,
+     "pass_rate": 0.25,
+     "mean_score": 0.45
+    }
+   }
+  },
+  "oracle": {
+   "per_task": {
+    "lb-00-lb-0008-easy": 1.0,
+    "lb-01-lb-0011-easy": 1.0,
+    "lb-02-lb-0003-easy": 1.0,
+    "lb-03-lb-0005-easy": 1.0,
+    "lb-04-lb-0024-mid": 1.0,
+    "lb-05-lb-0001-mid": 1.0,
+    "lb-06-lb-0002-mid": 1.0,
+    "lb-07-lb-0032-mid": 1.0,
+    "lb-08-lb-0021-hard": 1.0,
+    "lb-09-lb-0004-hard": 1.0,
+    "lb-10-lb-flip-0014-flip": 1.0,
+    "lb-11-lb-flip-0017-flip": 1.0,
+    "lb-12-lb-flip-0022-flip": 1.0,
+    "lb-13-lb-adv-0005-adversarial": 1.0,
+    "lb-14-lb-adv-0014-adversarial": 1.0
+   },
+   "slices": {
+    "all": {
+     "n": 15,
+     "passed": 15,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "anomaly:A1": {
+     "n": 3,
+     "passed": 3,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "anomaly:A2": {
+     "n": 2,
+     "passed": 2,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "anomaly:A3": {
+     "n": 1,
+     "passed": 1,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "anomaly:A4": {
+     "n": 1,
+     "passed": 1,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "anomaly:none": {
+     "n": 8,
+     "passed": 8,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "difficulty:adversarial": {
+     "n": 2,
+     "passed": 2,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "difficulty:easy": {
+     "n": 4,
+     "passed": 4,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "difficulty:flip": {
+     "n": 3,
+     "passed": 3,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "difficulty:hard": {
+     "n": 2,
+     "passed": 2,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    },
+    "difficulty:mid": {
+     "n": 4,
+     "passed": 4,
+     "pass_rate": 1.0,
+     "mean_score": 1.0
+    }
+   }
+  },
+  "sampled": {
+   "trials": 8,
+   "eps": 0.25,
+   "seed": 7,
+   "per_task": {
+    "lb-00-lb-0008-easy": {
+     "scores": [
+      1.0,
+      0.4,
+      1.0,
+      1.0,
+      0.4,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "pass^1": 0.75,
+     "pass^2": 0.5357,
+     "pass^4": 0.2143,
+     "pass_hat_k_curve": {
+      "pass^1": 0.75,
+      "pass^2": 0.5357,
+      "pass^3": 0.3571,
+      "pass^4": 0.2143,
+      "pass^5": 0.1071,
+      "pass^6": 0.0357,
+      "pass^7": 0.0,
+      "pass^8": 0.0
+     }
+    },
+    "lb-01-lb-0011-easy": {
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.4,
+      0.4
+     ],
+     "pass^1": 0.75,
+     "pass^2": 0.5357,
+     "pass^4": 0.2143,
+     "pass_hat_k_curve": {
+      "pass^1": 0.75,
+      "pass^2": 0.5357,
+      "pass^3": 0.3571,
+      "pass^4": 0.2143,
+      "pass^5": 0.1071,
+      "pass^6": 0.0357,
+      "pass^7": 0.0,
+      "pass^8": 0.0
+     }
+    },
+    "lb-02-lb-0003-easy": {
+     "scores": [
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "pass^1": 0.75,
+     "pass^2": 0.5357,
+     "pass^4": 0.2143,
+     "pass_hat_k_curve": {
+      "pass^1": 0.75,
+      "pass^2": 0.5357,
+      "pass^3": 0.3571,
+      "pass^4": 0.2143,
+      "pass^5": 0.1071,
+      "pass^6": 0.0357,
+      "pass^7": 0.0,
+      "pass^8": 0.0
+     }
+    },
+    "lb-03-lb-0005-easy": {
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "pass^1": 0.875,
+     "pass^2": 0.75,
+     "pass^4": 0.5,
+     "pass_hat_k_curve": {
+      "pass^1": 0.875,
+      "pass^2": 0.75,
+      "pass^3": 0.625,
+      "pass^4": 0.5,
+      "pass^5": 0.375,
+      "pass^6": 0.25,
+      "pass^7": 0.125,
+      "pass^8": 0.0
+     }
+    },
+    "lb-04-lb-0024-mid": {
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.4,
+      1.0,
+      0.0
+     ],
+     "pass^1": 0.75,
+     "pass^2": 0.5357,
+     "pass^4": 0.2143,
+     "pass_hat_k_curve": {
+      "pass^1": 0.75,
+      "pass^2": 0.5357,
+      "pass^3": 0.3571,
+      "pass^4": 0.2143,
+      "pass^5": 0.1071,
+      "pass^6": 0.0357,
+      "pass^7": 0.0,
+      "pass^8": 0.0
+     }
+    },
+    "lb-05-lb-0001-mid": {
+     "scores": [
+      0.4,
+      1.0,
+      1.0,
+      0.4,
+      1.0,
+      0.4,
+      1.0,
+      0.4
+     ],
+     "pass^1": 0.5,
+     "pass^2": 0.2143,
+     "pass^4": 0.0143,
+     "pass_hat_k_curve": {
+      "pass^1": 0.5,
+      "pass^2": 0.2143,
+      "pass^3": 0.0714,
+      "pass^4": 0.0143,
+      "pass^5": 0.0,
+      "pass^6": 0.0,
+      "pass^7": 0.0,
+      "pass^8": 0.0
+     }
+    },
+    "lb-06-lb-0002-mid": {
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "pass^1": 1.0,
+     "pass^2": 1.0,
+     "pass^4": 1.0,
+     "pass_hat_k_curve": {
+      "pass^1": 1.0,
+      "pass^2": 1.0,
+      "pass^3": 1.0,
+      "pass^4": 1.0,
+      "pass^5": 1.0,
+      "pass^6": 1.0,
+      "pass^7": 1.0,
+      "pass^8": 1.0
+     }
+    },
+    "lb-07-lb-0032-mid": {
+     "scores": [
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "pass^1": 0.875,
+     "pass^2": 0.75,
+     "pass^4": 0.5,
+     "pass_hat_k_curve": {
+      "pass^1": 0.875,
+      "pass^2": 0.75,
+      "pass^3": 0.625,
+      "pass^4": 0.5,
+      "pass^5": 0.375,
+      "pass^6": 0.25,
+      "pass^7": 0.125,
+      "pass^8": 0.0
+     }
+    },
+    "lb-08-lb-0021-hard": {
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.4,
+      1.0,
+      1.0
+     ],
+     "pass^1": 0.875,
+     "pass^2": 0.75,
+     "pass^4": 0.5,
+     "pass_hat_k_curve": {
+      "pass^1": 0.875,
+      "pass^2": 0.75,
+      "pass^3": 0.625,
+      "pass^4": 0.5,
+      "pass^5": 0.375,
+      "pass^6": 0.25,
+      "pass^7": 0.125,
+      "pass^8": 0.0
+     }
+    },
+    "lb-09-lb-0004-hard": {
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.4,
+      0.4,
+      1.0
+     ],
+     "pass^1": 0.75,
+     "pass^2": 0.5357,
+     "pass^4": 0.2143,
+     "pass_hat_k_curve": {
+      "pass^1": 0.75,
+      "pass^2": 0.5357,
+      "pass^3": 0.3571,
+      "pass^4": 0.2143,
+      "pass^5": 0.1071,
+      "pass^6": 0.0357,
+      "pass^7": 0.0,
+      "pass^8": 0.0
+     }
+    },
+    "lb-10-lb-flip-0014-flip": {
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      0.4,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "pass^1": 0.75,
+     "pass^2": 0.5357,
+     "pass^4": 0.2143,
+     "pass_hat_k_curve": {
+      "pass^1": 0.75,
+      "pass^2": 0.5357,
+      "pass^3": 0.3571,
+      "pass^4": 0.2143,
+      "pass^5": 0.1071,
+      "pass^6": 0.0357,
+      "pass^7": 0.0,
+      "pass^8": 0.0
+     }
+    },
+    "lb-11-lb-flip-0017-flip": {
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "pass^1": 0.875,
+     "pass^2": 0.75,
+     "pass^4": 0.5,
+     "pass_hat_k_curve": {
+      "pass^1": 0.875,
+      "pass^2": 0.75,
+      "pass^3": 0.625,
+      "pass^4": 0.5,
+      "pass^5": 0.375,
+      "pass^6": 0.25,
+      "pass^7": 0.125,
+      "pass^8": 0.0
+     }
+    },
+    "lb-12-lb-flip-0022-flip": {
+     "scores": [
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.4,
+      1.0
+     ],
+     "pass^1": 0.75,
+     "pass^2": 0.5357,
+     "pass^4": 0.2143,
+     "pass_hat_k_curve": {
+      "pass^1": 0.75,
+      "pass^2": 0.5357,
+      "pass^3": 0.3571,
+      "pass^4": 0.2143,
+      "pass^5": 0.1071,
+      "pass^6": 0.0357,
+      "pass^7": 0.0,
+      "pass^8": 0.0
+     }
+    },
+    "lb-13-lb-adv-0005-adversarial": {
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      0.4,
+      1.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "pass^1": 0.75,
+     "pass^2": 0.5357,
+     "pass^4": 0.2143,
+     "pass_hat_k_curve": {
+      "pass^1": 0.75,
+      "pass^2": 0.5357,
+      "pass^3": 0.3571,
+      "pass^4": 0.2143,
+      "pass^5": 0.1071,
+      "pass^6": 0.0357,
+      "pass^7": 0.0,
+      "pass^8": 0.0
+     }
+    },
+    "lb-14-lb-adv-0014-adversarial": {
+     "scores": [
+      1.0,
+      0.4,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "pass^1": 0.625,
+     "pass^2": 0.3571,
+     "pass^4": 0.0714,
+     "pass_hat_k_curve": {
+      "pass^1": 0.625,
+      "pass^2": 0.3571,
+      "pass^3": 0.1786,
+      "pass^4": 0.0714,
+      "pass^5": 0.0179,
+      "pass^6": 0.0,
+      "pass^7": 0.0,
+      "pass^8": 0.0
+     }
+    }
+   },
+   "mean": {
+    "pass^1": 0.775,
+    "pass^2": 0.5905,
+    "pass^4": 0.32
+   },
+   "pass_hat_k_curve": {
+    "pass^1": 0.775,
+    "pass^2": 0.5905,
+    "pass^3": 0.4405,
+    "pass^4": 0.32,
+    "pass^5": 0.225,
+    "pass^6": 0.1524,
+    "pass^7": 0.1,
+    "pass^8": 0.0667
+   }
+  }
  }
 }

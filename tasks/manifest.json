@@ -21,8 +21,8 @@
   "expected_anomalies": []
  },
  {
-  "task_id": "lb-03-lb-0006-easy",
-  "file_id": "LB-0006",
+  "task_id": "lb-03-lb-0005-easy",
+  "file_id": "LB-0005",
   "difficulty": "easy",
   "expected_decision": "decline",
   "expected_anomalies": []
@@ -78,15 +78,42 @@
   "expected_anomalies": []
  },
  {
-  "task_id": "lb-10-lb-0003-adversarial",
-  "file_id": "LB-0003",
+  "task_id": "lb-10-lb-flip-0014-flip",
+  "file_id": "LB-FLIP-0014",
+  "difficulty": "flip",
+  "expected_decision": "decline",
+  "expected_anomalies": [
+   "A1"
+  ]
+ },
+ {
+  "task_id": "lb-11-lb-flip-0017-flip",
+  "file_id": "LB-FLIP-0017",
+  "difficulty": "flip",
+  "expected_decision": "decline",
+  "expected_anomalies": [
+   "A1"
+  ]
+ },
+ {
+  "task_id": "lb-12-lb-flip-0022-flip",
+  "file_id": "LB-FLIP-0022",
+  "difficulty": "flip",
+  "expected_decision": "manual_review",
+  "expected_anomalies": [
+   "A2"
+  ]
+ },
+ {
+  "task_id": "lb-13-lb-adv-0005-adversarial",
+  "file_id": "LB-ADV-0005",
   "difficulty": "adversarial",
   "expected_decision": "decline",
   "expected_anomalies": []
  },
  {
-  "task_id": "lb-11-lb-0006-adversarial",
-  "file_id": "LB-0006",
+  "task_id": "lb-14-lb-adv-0014-adversarial",
+  "file_id": "LB-ADV-0014",
   "difficulty": "adversarial",
   "expected_decision": "decline",
   "expected_anomalies": []

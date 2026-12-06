@@ -4,11 +4,14 @@
 Approve iff DTI<=43 and LTV<=80 and FICO>=660 and no 90d delinquency.
 LTV 80-95 with everything else eligible -> approve + mortgage insurance (MI).
 FICO 620-659 otherwise eligible -> manual review. Thin file -> refer.
-Anything else -> decline. Every decision carries the rule-ids that fired, so
+Anything else -> decline. Before those rules run, documents that contradict the
+application beyond tolerance replace the stated value with the more conservative
+documented one (D1 income -> DTI re-derived, D2 bureau score -> FICO); see
+`label_file`. Every decision carries the rule-ids that fired, so
 the label path is fully auditable. This module is the SINGLE source of truth:
 the environment (env/tools.py) imports POLICY from here.
 """
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 @dataclass
 class Decision:
@@ -29,13 +32,39 @@ POLICY = [
     ("L5", "decline: 90d delinquency or ratios beyond grid",
      lambda p: True, "decline"),
 ]
+# document rules: applied to the profile BEFORE the outcome rules (label_file)
+DOC_RULES = [
+    ("D1", "documented income: if the paystub annualized income is more than 10% BELOW "
+           "stated income, underwrite on the paystub income and re-derive DTI as "
+           "stated_dti * stated_income / paystub_income"),
+    ("D2", "documented score: if the bureau score is more than 25 points BELOW stated "
+           "FICO, underwrite on the bureau score"),
+]
 RULE_INDEX = {rid: text for rid, text, _, _ in POLICY}
+RULE_INDEX.update(dict(DOC_RULES))
 
 def label(p) -> Decision:
     for rid, _desc, cond, outcome in POLICY:
         if cond(p):
             return Decision(p.file_id, outcome, [rid] + _context_rules(p))
     return Decision(p.file_id, "decline", ["L5"])
+
+def documented_profile(p, docs):
+    """Return (profile underwritten on documented values, doc rule ids applied)."""
+    import os
+    if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "validators.py")):
+        import validators as V  # flat task-workspace layout
+    else:
+        from data import validators as V
+    over = V.documented_overrides(p, docs)
+    fired = (["D1"] if "income" in over else []) + (["D2"] if "fico" in over else [])
+    return (replace(p, **over) if over else p), fired
+
+def label_file(p, docs) -> Decision:
+    """Policy label for a full file: document rules first, then POLICY."""
+    q, fired = documented_profile(p, docs)
+    d = label(q)
+    return Decision(p.file_id, d.outcome, fired + d.rules)
 
 def _context_rules(p):
     """informational flags that accompany a decision (never override it)."""
@@ -48,8 +77,8 @@ def _context_rules(p):
     return ctx
 
 if __name__ == "__main__":
-    import samplers
     from collections import Counter
+    from data.generators import samplers
     rows = samplers.sample_batch()
     ds = [label(p) for p in rows]
     print(Counter(d.outcome for d in ds))
