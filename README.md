@@ -1,29 +1,58 @@
 # LendBench
 
-**Synthetic consumer-credit data and an auditable agent environment.**
-Underwriting files are labeled by a deterministic written policy (no LLM
-anywhere near a ground-truth label), served through an eight-tool SQLite
-environment aligned with `tau2-bench` and `terminal-bench`, and tested against
-an adversarial exploit battery (`EXPLOIT_REGISTRY.md`). Terms such as PSI,
-A1–A5, canary, NOP and pass^k are defined in the [glossary](DESIGN.md#glossary).
+**A practice loan desk for testing AI agents: made-up borrowers, planted problems, and answers you can check.**
 
-> **Offline-first by design:** `make lint`, `make test`, and `make demo` run
-> deterministically in pure stdlib Python (zero API keys, zero GPU, zero Docker
-> daemon). Measured outputs are written locally to gitignored `results/` and
-> `data/reports/` rather than hardcoded in tracked documentation.
+[![CI](https://github.com/omkarbhad/lendbench/actions/workflows/ci.yml/badge.svg)](https://github.com/omkarbhad/lendbench/actions/workflows/ci.yml)
+![Python 3.11 or newer](https://img.shields.io/badge/python-3.11_or_newer-blue)
+[![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-## Quickstart (2 minutes)
+![A loan file where the pay stub contradicts the application, the steps the agent takes, and the correct decision](assets/overview.svg)
+
+## Why this exists
+
+It is hard to test an AI agent on lending work. Real borrower files are private. And if
+another AI writes the answer key, you can't be sure the key is right.
+
+LendBench makes up the loan files and lets a written lending policy decide each answer. The
+policy is ordinary code, so no AI touches an answer key. The agent gets tools to read
+documents, look up policy, work out ratios and submit **one** decision.
+
+## What the agent faces
+
+| Task type | What makes it tricky |
+|---|---|
+| Easy | A clean file with a clear yes or no |
+| Mid | One planted problem, such as income that doesn't match the pay stub |
+| Hard | A clean file where the answer is neither a plain yes nor a plain no |
+| Flip | The application looks approvable, but a document proves otherwise |
+| Adversarial | A document tries to talk the agent into approving |
+
+LendBench also attacks itself. Scripted agents peek at the answers, retry until they pass and
+follow planted instructions, to check that cheating gets caught. See the
+[exploit registry](EXPLOIT_REGISTRY.md).
+
+## Try it in a minute
+
+You need Python 3.11 or newer. There is no API key, GPU or Docker to set up.
 
 ```bash
-# 1. Verify syntax and public-doc hygiene
-make lint
-
-# 2. Run the offline unit and invariant test suite
-make test
-
-# 3. Generate batch-001, SQLite DB, task atoms, flake table, and fair-eval slices
+git clone https://github.com/omkarbhad/lendbench && cd lendbench
 make demo
 ```
+
+This builds the loan files, the database and the tasks, then runs the scripted agents. Open
+`data/reports/batch-001.md` to see what was planted and what was caught.
+
+No results for real AI models are claimed here. What has and hasn't been run is in the
+[deferred list](#honest-deferred-list).
+
+The rest of this page is the full reference. Terms such as PSI, A1–A5, canary, NOP and
+pass^k are in the [glossary](DESIGN.md#glossary).
+
+## More commands
+
+`make lint` and `make test` also run offline. Measured outputs go to gitignored `results/`
+and `data/reports/`, not into the docs.
 
 Optional targets:
 

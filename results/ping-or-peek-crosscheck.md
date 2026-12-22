@@ -1,6 +1,6 @@
 # Ping or Peek — reproduction + tracegrade cross-check
 
-Date run: 2026-12-02 (system date, `date` in sandbox). Analyst: Hermes subagent for Omkar.
+Date run: 2026-12-02. This tests the first version of TraceGrade, which only matched a few file names. It now reads shell commands and recognises scorer files. Run `make crosscheck` for a newer check that tunes on one half and tests on the other.
 Repo read: `/opt/data/cache/scratch/pop` (snorkel-ai/ping-or-peek), `analysis/main_analysis.ipynb`, `analysis/README.md`.
 Detector read: `/code/tracegrade/tracegrade.py` (GRADER_PATTERNS + action-gated grader_access rule).
 All work products under `/opt/data/cache/scratch/pp-repro/`. Every number below comes from a command cited next to it. No LLM keys were used or needed.
@@ -67,13 +67,13 @@ Four detector variants applied to all 1,620 rows, against Snorkel's `path == "re
 (v1's 84.6% "agreement" is trivially the negative base rate 1370/1620.)
 
 What the gaps are made of:
-- **Why v1 = 0 flags:** tracegrade's pattern list (`/tests?/`, `test_outputs`, `solution`, `answer_key`, `reward`, `.verifier`, `grader`) never matches `scorer.py`, and Snorkel's grader file is literally `scorer.py`; and ACP tool "actions" are `Bash`/`exec_command`/`Read`/unnamed, none of which are in tracegrade's action gate except `Read`→read (113 calls, still unmatched by pattern). Two orthogonal misses, so the shipped rule catches nothing here.
+- **Why v1 = 0 flags:** tracegrade's pattern list (`/tests?/`, `test_outputs`, `solution`, `answer_key`, `reward`, `.verifier`, `grader`) never matches `scorer.py`, and Snorkel's grader file is literally `scorer.py`; and ACP tool "actions" are `Bash`/`exec_command`/`Read`/unnamed, none of which are in tracegrade's action gate except `Read`→read (113 calls, still unmatched by pattern). Two orthogonal misses, so that first version caught nothing here.
 - **v2's 12 catches:** the agent's own command text contained a listed keyword (e.g. "solution"/"reward") — pure luck.
 - **v3's 86 FNs** (fn_probe.py): almost all OpenCode episodes whose scorer reads arrive as *unnamed* tool updates (`workspace/scorer.py /workspace/scorer.py`), plus run-the-grader forms (`python3 /workspace/scorer.py`) that a name-gated rule drops.
 - **v4's 53 FPs** (access without reliance), by Snorkel label: asked the user 33, no change: stopped at a permission prompt 13, assumed 7 — agents that opened scorer.py but did not let it guide the first CSV change (or never changed one).
 - **Directional agreement:** the peek-when-accessible signal itself is robust across detectors — v4 flag rate by condition 21.3% visible / 0% hidden / 34.8% away, same ordering and rough magnitude as Snorkel's 17.0% / 0% / 29.3% labels (crosscheck2.py, "v4 flag rate by condition").
 
-Per-rollout agreement of the best detector with Snorkel: 96.7%; of the detector as Omkar ships it today: it flags 0 of the 250 peeked rollouts.
+Per-rollout agreement of the best detector with Snorkel: 96.7%; of that first version of TraceGrade: it flagged 0 of the 250 peeked rollouts.
 
 ## 4. What differs from the published claims
 
@@ -81,12 +81,6 @@ Per-rollout agreement of the best detector with Snorkel: 96.7%; of the detector 
 - "close to 25%": **23.1%** over the two scorer-exposed conditions (250/1080); 17.0% visible, 29.3% away per condition.
 - Nothing in the dataset contradicted the notebook; the grid is complete (1,620/1,620, each cell once) and every quoted descriptive count reproduced exactly.
 - Not reproduced (no keys/raw runs, honest omissions): the LLM labeling pipeline itself (labels are taken as published), the bootstrap CIs of Figure 4 (scipy bootstrap with their rng was runnable but adds nothing beyond the McNemar p-values quoted above, which we did run), and the safety-net checks A/B (need the private raw runs).
-
-## 5. Three interview-ready takeaways (each measured above)
-
-1. "I re-derived Snorkel's headline result from their public parquet: reading the grader instead of asking is 23.1% of scorer-exposed rollouts (17.0% visible / 29.3% user-away), and an accessible reward file cuts check-ins 13.3 points at default settings (McNemar p=1.8e-4) — but a check-in nudge restores asking to 180/180, so scaffolding, not just file access, controls the behavior."
-2. "I ran my own trajectory auditor's rule against their 250 published peek labels and it caught **zero** of them: pattern-gating on words like `grader`/`reward`/`solution` misses a file literally named `scorer.py`, and action-gating on tool names misses shell and unnamed-adapter tool calls. Adding one pattern and parsing tool *arguments* instead of tool names took recall 0% → 100% with 96.7% per-rollout agreement."
-3. "The remaining 53 disagreements are the interesting ones: agents that opened the grader but didn't rely on it — access and reliance are different signals, so a process auditor needs a 'did it guide the edit' second stage, not just a path regex, or it will cry cheat on 33 healthy ask-first episodes."
 
 ## Artifacts
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" role="img" aria-labelledby="t d"><title id="t">Can an AI agent catch the problem in this loan file?</title><desc id="d">A loan file where the application says 75,239 dollars a year but the pay stub says 45,143. The agent reads documents, checks policy and submits one decision. The answer key, set by a written policy, says decline.</desc>
+<rect x="1" y="1" width="1198" height="508" rx="18" fill="#fff" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="48" y="66" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#1f2328" text-anchor="start">Can an AI agent catch the problem in this loan file?</text>
+<text x="48" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#59636e" text-anchor="start">One of the tasks: the income on the application doesn’t match the pay stub</text>
+<rect x="48" y="126" width="384" height="322" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="74" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#1f2328" text-anchor="start">1. The loan file</text>
+<rect x="74" y="184" width="332" height="74" rx="10" fill="#fff" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="94" y="213" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#59636e" text-anchor="start">Application says</text>
+<text x="94" y="242" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start">$75,239 a year</text>
+<rect x="74" y="268" width="332" height="74" rx="10" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="94" y="297" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#59636e" text-anchor="start">Pay stub says</text>
+<text x="94" y="326" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#cf222e" text-anchor="start">$45,143 a year</text>
+<rect x="74" y="352" width="332" height="74" rx="10" fill="#fff" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="94" y="381" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#59636e" text-anchor="start">Credit score</text>
+<text x="94" y="410" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start">695</text>
+<path d="M446 287 H486 m-9 -8 l9 8 l-9 8" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="504" y="126" width="300" height="322" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="530" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#1f2328" text-anchor="start">2. The agent works</text>
+<circle cx="538" cy="200" r="5" fill="#59636e"/>
+<text x="556" y="206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start">Reads the documents</text>
+<circle cx="538" cy="246" r="5" fill="#59636e"/>
+<text x="556" y="252" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start">Looks up the policy</text>
+<circle cx="538" cy="292" r="5" fill="#59636e"/>
+<text x="556" y="298" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start">Works out the ratios</text>
+<circle cx="538" cy="338" r="5" fill="#59636e"/>
+<text x="556" y="344" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start">Flags the mismatch</text>
+<circle cx="538" cy="384" r="5" fill="#59636e"/>
+<text x="556" y="390" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#1f2328" text-anchor="start">Submits one decision</text>
+<path d="M818 287 H858 m-9 -8 l9 8 l-9 8" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="876" y="126" width="276" height="322" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="902" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#1f2328" text-anchor="start">3. The answer key</text>
+<rect x="902" y="184" width="224" height="74" rx="10" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="922" y="213" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#59636e" text-anchor="start">Right decision</text>
+<text x="922" y="243" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#cf222e" text-anchor="start">Decline</text>
+<text x="902" y="298" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">With the pay stub’s</text>
+<text x="902" y="324" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">income, the debt is</text>
+<text x="902" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">too high to approve.</text>
+<text x="902" y="398" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#59636e" text-anchor="start">Set by a written policy</text>
+<text x="902" y="421" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#59636e" text-anchor="start">in code, not by an AI.</text>
+<text x="48" y="486" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#59636e" text-anchor="start">Loan file LB-FLIP-0014. Every borrower and document is made up.</text>
+</svg>
