@@ -127,7 +127,7 @@ artifacts:
 See [SPEC.md](SPEC.md) for formal contracts and [DESIGN.md](DESIGN.md) for
 architecture decisions, rejected alternatives, and the threat model.
 
-## What broke in review & what we hardened
+## What broke in review & what I hardened
 
 - **Leaked grader files in task images:** early task Dockerfiles copied the whole
   task folder (exposing `tests/` and answers to the agent workspace); hardened to
@@ -170,6 +170,13 @@ architecture decisions, rejected alternatives, and the threat model.
 - **GRPO GPU training:** `train/configs/grpo_qwen.yaml` and
   `runbooks/kaggle.md` / `runbooks/fal.md` specify the training contract and
   cost math, unrun without a GPU.
+
+## Similar tools
+
+- [UWBench](https://underwritingbench.com/) — open benchmark for AI credit underwriting built on real commercial credit files (public alpha); LendBench uses generated consumer loan files decided by deterministic policy code.
+- [STICKBUG](https://stickbug.co/usecases/underwriting-models) — generates synthetic loan files with cross-document consistency for underwriting models; LendBench adds a tool-calling agent environment, exploit agents, and task graders.
+- [DAPLab Mortgage Underwriting Agents](https://daplab.cs.columbia.edu/general/2026/03/16/benchmarking-mortgage-underwriting-agents.html) — evaluates underwriting agents on realistic loan-officer questions; LendBench grades tool-based file review with a single final decision and hard policy gates.
+- [multi-agent-loan-origination](https://github.com/rh-ai-quickstart/multi-agent-loan-origination) — reference application demonstrating multi-agent loan origination workflows; LendBench is an evaluation harness focused on verifiable policy labels and reward-hacking checks.
 
 ## How the three projects fit together
 
