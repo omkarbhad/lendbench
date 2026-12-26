@@ -173,10 +173,10 @@ architecture decisions, rejected alternatives, and the threat model.
 
 ## Similar tools
 
-- [UWBench](https://underwritingbench.com/) — open benchmark for AI credit underwriting built on real commercial credit files (public alpha); LendBench uses generated consumer loan files decided by deterministic policy code.
-- [STICKBUG](https://stickbug.co/usecases/underwriting-models) — generates synthetic loan files with cross-document consistency for underwriting models; LendBench adds a tool-calling agent environment, exploit agents, and task graders.
-- [DAPLab Mortgage Underwriting Agents](https://daplab.cs.columbia.edu/general/2026/03/16/benchmarking-mortgage-underwriting-agents.html) — evaluates underwriting agents on realistic loan-officer questions; LendBench grades tool-based file review with a single final decision and hard policy gates.
-- [multi-agent-loan-origination](https://github.com/rh-ai-quickstart/multi-agent-loan-origination) — reference application demonstrating multi-agent loan origination workflows; LendBench is an evaluation harness focused on verifiable policy labels and reward-hacking checks.
+- [Underwriting Bench](https://underwritingbench.com/): a planned independent test for AI underwriting with cases that are held back. It had no published results when I looked in December 2026. LendBench can be run and read today, and its cases are generated.
+- [STICKBUG](https://stickbug.co/usecases/underwriting-models): sells synthetic loan files whose documents agree with each other. LendBench is the test around the files: tools for the agent, a final decision and a grader.
+- [TidalWave benchmark, Columbia NLP Lab](https://daplab.cs.columbia.edu/general/2026/03/16/benchmarking-mortgage-underwriting-agents.html): questions a loan officer would ask an agent. LendBench grades one final decision on a whole file.
+- [multi-agent-loan-origination](https://github.com/rh-ai-quickstart/multi-agent-loan-origination): a reference app that shows agents working through a loan. LendBench is a test, not an app.
 
 ## How the three projects fit together
 
